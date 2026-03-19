@@ -1450,6 +1450,10 @@ PrefabInstance:
       propertyPath: m_fontSize
       value: 27.9
       objectReference: {fileID: 0}
+    - target: {fileID: 1695852459308153120, guid: f342bb666b2e514429348d193a7608d7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3239860554289785216, guid: f342bb666b2e514429348d193a7608d7, type: 3}
       propertyPath: m_Name
       value: P_CardStack
